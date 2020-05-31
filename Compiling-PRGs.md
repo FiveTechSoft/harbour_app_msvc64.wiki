@@ -1,7 +1,7 @@
 ![](https://github.com/FiveTechSoft/screenshots/blob/master/customBuildTool.PNG?raw=true)
 
 ```
-harbour\harbour -n %(Identity) -Iharbour\include
+harbour\bin\harbour -n %(Identity) -Iharbour\include
 
 %(Filename).c
 ```
